@@ -1,6 +1,11 @@
-# The Grading Simulator
+# The Grading Simulator (Coursework Archive)
 
-Welcome to **The Grading Simulator** repository. Follow the setup instructions below carefully to ensure all dependencies, Git LFS assets, and external packages load correctly.
+> **📌 Academic Version Notice (Not the Full Release)**  
+> This repository preserves the frozen **two-day vertical slice** of *Final Exam: The Grading Simulator 3D*, created for academic coursework (**COMP 4900SEF: Creative Programming for Games**, HKMU).  
+>  
+> This public build is maintained strictly for **academic evaluation and portfolio reference** and does **not** represent the final game. Ongoing development toward our planned full commercial release (featuring additional working days, expanded storylines, and full visual/audio polish) is continuing separately in a private repository.
+
+Welcome to **The Grading Simulator** coursework archive. Follow the setup instructions below carefully to ensure all dependencies, Git LFS assets, and external packages load correctly.
 
 ---
 
