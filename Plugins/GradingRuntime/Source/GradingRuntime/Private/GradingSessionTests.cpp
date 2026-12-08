@@ -1,7 +1,7 @@
 #include "GradingStore.h"
 #include "GradingSessionLibrary.h"
 
-#if WITH_DEV_AUTOMATION_TESTS
+#if WITH_DEV_AUTOMATION_TESTS && WITH_EDITOR
 #include "Misc/AutomationTest.h"
 #include "Engine/GameInstance.h"
 #include "Kismet/GameplayStatics.h"
